@@ -9,22 +9,22 @@
   />
 </a>
 
-### I'm Hassan 😉, Angular engineer who ships fast with AI-assisted development.
+### I'm Hassan 😉, a product engineer. I take features from design to shipped code with AI agents.
 
 ## More about me 🙂
 
-#### Angular | React | NgRx | Test-driven development | Responsive Web Design | UI/UX
+#### Claude Code | AI agents | Angular | TypeScript | UX Design
 
-- Angular engineer with 8 years of experience 💼
-- Currently working on open-source [Angular AI component library](https://github.com/hassantayyab/angular-ai-kit) 🎒
+- I come from UX design and Angular, so I care about how a product feels as much as how it's built 💼
+- I check the work at every step
+- Working on [Angular AI Kit](https://github.com/hassantayyab/angular-ai-kit), an open-source component library for AI chat interfaces 🎒
 
 ### What I Write About
 - Angular architecture & performance
-- AI-assisted development workflows
-- Building and shipping products fast
+- Building with Claude Code and AI agents
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/hassan-t-dogar/) | [Website](https://hassantayyab.com/) | [Twitter/X](https://x.com/htdogar)
+[Website](https://hassantayyab.com/) | [LinkedIn](https://www.linkedin.com/in/hassan-t-dogar/) | [YouTube](https://www.youtube.com/@hassantayyabbuilds) | [X](https://x.com/htdogar)
 
 ## My toolbox 🧰
 
